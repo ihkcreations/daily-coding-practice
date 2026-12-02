@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Password Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Password Generator</h1>
+    <div class="output-group">
+      <input type="text" id="passwordOutput" readonly aria-label="Generated password">
+      <button id="copyBtn" type="button">Copy</button>
+    </div>
+    <div class="controls">
+      <label for="lengthRange">Length: <span id="lengthVal">16</span></label>
+      <input type="range" id="lengthRange" min="6" max="64" value="16">
+      <fieldset class="options">
+        <legend>Characters</legend>
+        <label><input type="checkbox" id="upperCb" checked> Uppercase (A-Z)</label>
+        <label><input type="checkbox" id="lowerCb" checked> Lowercase (a-z)</label>
+        <label><input type="checkbox" id="numCb" checked> Numbers (0-9)</label>
+        <label><input type="checkbox" id="symCb" checked> Symbols (!@#$)</label>
+      </fieldset>
+    </div>
+    <button id="generateBtn" type="button">Generate Password</button>
+    <section class="cpp-section">
+      <h2>C++ Console Application</h2>
+      <p>Equivalent logic implemented in standard C++:</p>
+      <pre><code id="cppCode"></code></pre>
+      <h3>Sample Outputs</h3>
+      <pre><code id="cppOutput"></code></pre>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
